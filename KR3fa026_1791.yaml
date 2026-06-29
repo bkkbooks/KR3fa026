@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1791
+seq: 1791
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵五等墤墓之圖墤墓一水亥宮經度三百三十度三十七分緯度赤北三度一十二分宿度危一十三度
+  hash: sha256:c6f40bb294e41729f24014d7d706a288449be4880110666924fe9446deac27a7
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:982bad57f2c03265de8b540e9b63eb53000d78dcc64b0c041059bec875ca2bf7

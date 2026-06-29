@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1927
+seq: 1927
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 緯度赤北四十七度宿度危十度星骵螣蛇十六亥宮經度三百三十二度緯度赤北四十六度宿度危十四度星骵
+  hash: sha256:363a8ca36f8a846584d4baf518688abd75537de4bb0f1de7ab8f2e780b24a549
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:bb59c538287c7028e2faf96eac0df0c2b8417234f3ad741a9ec0c833b2f07ce4

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/523
+seq: 523
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 婁宿無名之星婁宿南四火戍宮經度二十五度五十分緯度赤北二十度二十四分宿度婁十一度星骵六等婁宿南五王戍宮經度二十八度二分
+  hash: sha256:79047401a085fb03cb31041968e6766caf5cf8461fff8f2de81c2b8fb3cf1b65
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:853ef26b96c929ff9a7aa173082044aabda2e7f29b41c08666418cfa8d96855c

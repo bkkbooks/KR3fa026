@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1945
+seq: 1945
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度張十三度星骵四等張宿三金巳宮經度一百五十二度六分緯度赤南一十四度五十六分宿度本十七度星骵四等張宿四金巳宮
+  hash: sha256:78610c88ab4179e0ff05095769298047efd43d62f614962b40b4ffd867fd9f57
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:e608bbc969e96da6d2025004aa8d090b31530bd6bcf36ee13d97fabe81f74438

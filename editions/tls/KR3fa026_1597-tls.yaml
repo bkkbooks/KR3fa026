@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1597
+seq: 1597
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱元子纂輯女宿女宿之圖女宿一水土子宮
+  hash: sha256:d6fa44abe57dd42f0b574b96c7ca2869150fff18faaadfdef229ca6acee63d01
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:86db891a2b0dbb025e9386a9191b5c66066e19c4a800c219b2096963c8895aad

@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/1962
+seq: 1962
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p497.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup455, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 11, content: '', id: KR3fa026_tls_001-p497.s11}
+  - {type: line-break, offset: 11, content: '', id: KX_11_dup444, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 20, content: '', id: KR3fa026_tls_001-p497.s12}
+  - {type: line-break, offset: 20, content: '', id: KX_12_dup437, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3fa026_tls_001-p497.s13}
+  - {type: line-break, offset: 26, content: '', id: KX_13_dup428, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 30, content: '', id: KR3fa026_tls_001-p497.s14.1}
+  - {type: line-break, offset: 30, content: '', id: KX_14_dup420, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg-start', offset: 33, content: '', id: KR3fa026_tls_001-p497.s14.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p497.s14.2]}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR3fa026_tls_001-p497.s14.2}
+  - {type: 'tls:seg-end', offset: 37, content: '', id: KR3fa026_tls_001-p497.s14.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 37, content: '', id: KR3fa026_tls_001-p497.s15}
+  - {type: line-break, offset: 37, content: '', id: KX_15_dup422, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 47, content: '', id: KR3fa026_tls_001-p497.s16}
+  - {type: line-break, offset: 47, content: '', id: KX_16_dup412, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 53, content: '', id: KR3fa026_tls_001-p497.s17}
+  - {type: line-break, offset: 53, content: '', id: KX_17_dup410, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:cabeca916d4b2db40b1ef4a4f2e204ea2548f620546382124036230fc0d60dbe

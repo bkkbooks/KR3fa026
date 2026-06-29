@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/230
+seq: 230
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等貫索六金水卯宮經度二百三十三度三十二分緯度赤北二十七度一十七分宿度心三度星骵四等貫索七金水卯宮經度二百三十五度三十六分
+  hash: sha256:c079b77d537219f97b54145871a5cdfede70fdb2826c73397c01f700d64b99ad
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:cae1086e2d93ea0a2e664279cd06515c7ba7390c06f09f48ea234d14646662d9

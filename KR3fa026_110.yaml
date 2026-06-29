@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/110
+seq: 110
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等
+  hash: sha256:e67b9767e709c2e032d1d4d7cf014d3be80b9dd9317790e3b96ed9f4cb8ec75a
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:3ce64cff21f630a094c23bc5f2528343a6a9a59d79d0756954ca965893008165

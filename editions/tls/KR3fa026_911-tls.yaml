@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/911
+seq: 911
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經度二十七分緯度赤北六度九分宿度奎二度星骵六等鈇鑕之圖
+  hash: sha256:24122066cc1a2d07743d7404661326aa86ae0512e422fbc2b2030fa529b2f726
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:4fc7fbf749409f9e4b5f3180291dcc10ae6e82fd3084dd7cf98718cc7ff8a621

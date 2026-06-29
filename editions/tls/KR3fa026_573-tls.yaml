@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/573
+seq: 573
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度胃一十三度星骵四等天船之圖
+  hash: sha256:7d2a35583af13dc5cc40e76a97f7200856370685895d81e67f0aa672c61f2807
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:dee228cb4461df5a7239aa927207b1c26645364fc3a0bb68944eea58b07e0036

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1785
+seq: 1785
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 造父一土木亥宮經度三百三十五度一十四分緯度赤北五十六度一十五分宿度室三度星骵四等造父二土木亥宮經度三百三十一度一十分緯度赤北五十七度一十五分
+  hash: sha256:0ac840f954a2392dbbc3574a88ce735aa56a63ad8f4200c9a8fbf66f196e7dad
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:7114de6ed69fb9174791cce1424f550eddf4e5ceb08975bfabcbd24516a7bd9a

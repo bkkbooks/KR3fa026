@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/995
+seq: 995
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 閣道西十一金土戍宮經度六度七分緯度赤北四十四度五十七分宿度奎八度星骵六等策西金土戍宮經度八度四十六分緯度赤北五十七度一十二分
+  hash: sha256:baf46c172c8311e3f1df5b6f999fb76aceb02716f2e8a9abd736708a2cb7df3a
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:857979f5a518ddc31a27110eee923ff3a0c81195d5f4d51fa27cdf38ee7a48e3

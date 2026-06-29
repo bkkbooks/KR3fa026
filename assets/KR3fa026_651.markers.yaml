@@ -1,0 +1,13 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/651
+seq: 651
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p165.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup151, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR3fa026_tls_001-p165.s2}
+  - {type: line-break, offset: 12, content: '', id: KX_2_dup150, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 17, content: '', id: KR3fa026_tls_001-p165.s3}
+  - {type: line-break, offset: 17, content: '', id: KX_3_dup151, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  back: []
+hash: sha256:3fc8ce004ffa6d32575ed9f7391b994dfafae616716bd2f68ec446cbba2c28ea

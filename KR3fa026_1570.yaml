@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1570
+seq: 1570
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 輦道之圖輦道一丑宮經度二百八十一度緯度赤北三十二度宿度斗十四度
+  hash: sha256:008dcfec83e9dfcb0fe9802729be4ab4b9d6e460339f5c8443bcef1f67e5ec10
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:131bd35fec5f6ba564b0dc3055ff5285535566d68f8360f4acdd0a8477e593e9

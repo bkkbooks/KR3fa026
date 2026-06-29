@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1508
+seq: 1508
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度女四等星骵牛宿五金火子宮經度二百一度五十三分緯度緯度一十九度四十八分宿度赤南女四度星骵牛宿六金火子宮
+  hash: sha256:dbbd0a9d9d6e7315760af320fd2932aa03bd75f8403fc9db3520e743ad88104f
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:44b67ce67992ed265e3b6d135bdc4960fd577fc8adf2c83bac2b7812522d71a6

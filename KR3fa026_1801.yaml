@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1801
+seq: 1801
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度危八度太星骵虚梁四子宮經度三百二十八度五緯度赤南八度五十分宿度危九度五十分星骵盖屋之圖
+  hash: sha256:6b2b66ba03dfd9f0800bcc8612976137f6ef5716ae18f2fa35384b26f78f6137
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:006061d7b8fc936de37303efd31c570764b51c80aac6f49af47dded6b6eabb5b

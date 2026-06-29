@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1404
+seq: 1404
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尾宿無名之星天江北五寅宮經度二百五十五度三十五分緯度赤南二十三度一十一分宿度尾十九度星骵四等天江北六寅宮經度二百五十三度四十四分
+  hash: sha256:7374b4a67c850b096344e8a5ea06545cbfa80537bf3cae6dc688853df8e9876a
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:8d72df4e2f926db2e19ee5b7767b699b95e6c3443d53a8727d65c7e3c557214c

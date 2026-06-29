@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/464
+seq: 464
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 氏宿無名之星氐宿內五火土卯宮經度二百二十度一十七分緯度赤南六度一十九分宿度氐十二度星骵五等氐宿內六水木卯宮經度二百二十度四十五分
+  hash: sha256:e1a1509a316246d195bf8ecb104cf7a0967c5937b808072cb4b106b2110cc3b7
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:200998228f2d2646ee5852133c05783caa088656d828b8a5ecab425759d0bc0d

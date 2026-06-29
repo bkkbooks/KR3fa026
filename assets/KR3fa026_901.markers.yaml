@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/901
+seq: 901
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p228.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup210, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 5, content: '', id: KR3fa026_tls_001-p228.s11}
+  - {type: line-break, offset: 5, content: '', id: KX_11_dup205, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 9, content: '', id: KR3fa026_tls_001-p228.s12.1}
+  - {type: line-break, offset: 9, content: '', id: KX_12_dup201, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg-start', offset: 12, content: '', id: KR3fa026_tls_001-p228.s12.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p228.s12.2]}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR3fa026_tls_001-p228.s12.2}
+  - {type: 'tls:seg-end', offset: 14, content: '', id: KR3fa026_tls_001-p228.s12.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR3fa026_tls_001-p228.s13}
+  - {type: line-break, offset: 14, content: '', id: KX_13_dup194, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3fa026_tls_001-p228.s14}
+  - {type: line-break, offset: 26, content: '', id: KX_14_dup192, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 35, content: '', id: KR3fa026_tls_001-p228.s15}
+  - {type: line-break, offset: 35, content: '', id: KX_15_dup194, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 40, content: '', id: KR3fa026_tls_001-p228.s16}
+  - {type: line-break, offset: 40, content: '', id: KX_16_dup188, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 44, content: '', id: KR3fa026_tls_001-p228.s17.1}
+  - {type: line-break, offset: 44, content: '', id: KX_17_dup189, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg-start', offset: 47, content: '', id: KR3fa026_tls_001-p228.s17.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p228.s17.2]}
+  - {type: 'tls:seg', offset: 47, content: '', id: KR3fa026_tls_001-p228.s17.2}
+  back: []
+hash: sha256:5a86ed277a99b0a5f61cb25a0539d79cc9e71d556c89d9bf1ef570e009a6f518

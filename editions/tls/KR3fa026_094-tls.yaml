@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/94
+seq: 94
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度翌七度星骵五等少㣲三已宮經度一百五十七度一十分緯度北二十三度三十二分宿度翌五度星骵六等少㣲四已宮
+  hash: sha256:d0f70a26496cc991ae7af88828284e60859608af7b03b77663b0305249e9581b
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:d3a52a95fed5d1bc9c59a41072644afe95816ffd3d1737cbf27b67319c69a479

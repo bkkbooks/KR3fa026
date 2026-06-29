@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/627
+seq: 627
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天社之圖天社一土未宮經度一百一十九度五十六分
+  hash: sha256:ae6fa08bbafe928c3c417d97a58707b90dd82e9b5211debc60d4a022f285044c
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:ff6e9ad0d32efcc2c1d97cd164def991a3db617984217d7eb0f2139b89c3dfb8

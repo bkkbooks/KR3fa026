@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/1418
+seq: 1418
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p359.s10.1}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup327, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg-start', offset: 2, content: '', id: KR3fa026_tls_001-p359.s10.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p359.s10.2]}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3fa026_tls_001-p359.s10.2}
+  - {type: 'tls:seg-end', offset: 6, content: '', id: KR3fa026_tls_001-p359.s10.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR3fa026_tls_001-p359.s11}
+  - {type: line-break, offset: 6, content: '', id: KX_11_dup319, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR3fa026_tls_001-p359.s12}
+  - {type: line-break, offset: 18, content: '', id: KX_12_dup313, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 30, content: '', id: KR3fa026_tls_001-p359.s13}
+  - {type: line-break, offset: 30, content: '', id: KX_13_dup306, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 35, content: '', id: KR3fa026_tls_001-p359.s14}
+  - {type: line-break, offset: 35, content: '', id: KX_14_dup301, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 39, content: '', id: KR3fa026_tls_001-p359.s15}
+  - {type: line-break, offset: 39, content: '', id: KX_15_dup302, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 43, content: '', id: KR3fa026_tls_001-p359.s17.1}
+  - {type: line-break, offset: 43, content: '', id: KX_17_dup297, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg-start', offset: 45, content: '', id: KR3fa026_tls_001-p359.s17.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p359.s17.2]}
+  - {type: 'tls:seg', offset: 45, content: '', id: KR3fa026_tls_001-p359.s17.2}
+  back: []
+hash: sha256:d45d508de1120e1b1de43c74636d50aa441acaf79af07e6133f5b1a60b7d53ac

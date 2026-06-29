@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/786
+seq: 786
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等四瀆之國四瀆一未宮經度一百度三十八分緯度赤北一十三度五分
+  hash: sha256:587f1e51acd935801ec7ef3426b44d5a22f935b9805649bcc73787007c182682
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:2b65913a0ad5da08ae4003a010a828fcec22655965dd22c7775c079d9cd8774b

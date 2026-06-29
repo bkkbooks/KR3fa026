@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/288
+seq: 288
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 女床西五水寅宮經度二百五十二度緯度赤北三十六度三十八分宿度尾十六度星度五等女床西六寅宮經度二百四十七度三十三分宿度赤北三十九度四十七分
+  hash: sha256:b35f7bd91a2f73becd593a1581068df4a8cfa099eb62d114dc7639bdbb96a307
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:a1a1175b775a2ac491b44ade8c5d08fdfa3e4d3cb7d2b9ade3b2748e02929e72

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1954
+seq: 1954
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 緯度赤南八度四十四分宿度張九度星骵四等張宿西八金土午宮經度一百三十六度二十九分緯度赤南一十五度二十分宿度張一度星骵三等
+  hash: sha256:21d5101d0ad980baa7cc2174e2944a5c4aa4ae154cde80ad9362d34146ea8dd6
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:64908b4ad17ed8564e9d3ec07ecf3a00ac106dbe5b569cbb99e55a8e7ad1a737

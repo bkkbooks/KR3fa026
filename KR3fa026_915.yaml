@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/915
+seq: 915
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 壁宿無名之星霹靂北金土戍宮經度三百四十五度二十三分緯度赤北三度二十四分宿度室十三度星骵六等
+  hash: sha256:058dd5c9de2a1f956096b0c9e1c6ccb486f094fcc8457b221d92bc783dfff367
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:5ed9850d4ec7e130c636487daab3c2311dd4fe4dbcf39584359009e3cdf9dab4

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/679
+seq: 679
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度柳十度星骵六等
+  hash: sha256:7af3f7f168128db2b25ed247f678d877d951143f2e6e378088bf6757a7b0bba1
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:4d20d2599b89bf5ce74ef2b85aae4d9d683fc1ae93198df99f8e92d1208748ff

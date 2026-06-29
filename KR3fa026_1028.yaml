@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1028
+seq: 1028
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱元子纂輯参宿参宿之圖
+  hash: sha256:87b4b2c0c02735005111f35d9e7b83bea65d28778e01c344b0a2446868d9101a
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:5fb58d322eaefdfd01d62e8388bd83a9a8baf62f0b84220b6ba7f0d596c7e3a7

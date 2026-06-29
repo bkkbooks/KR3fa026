@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1096
+seq: 1096
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱元子纂輯昂宿昂宿之圖
+  hash: sha256:5d980c67428e5d3063db93c93e0f86a24b6adc4c683238d2bfc05df4b13e90fe
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:97bf92f75745182b40e59299d1e5e59d130566042a6a0cf86029013dbfbe571c

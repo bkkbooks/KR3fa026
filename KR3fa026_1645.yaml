@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1645
+seq: 1645
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵二等天津五金水子宮經度三百一十度五十九分緯度赤南三十九度五十一分宿度虚二度星骵四等天津六金水子宮經度三百一十五度五分
+  hash: sha256:da50393dd6505e71e6ae01227ae4fdd343fe5488c21a6a240383ae4b328169b5
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:52b3bb08ee183064cd722c0b83cdc831639311d3bf48efc0f74e4af9b3d90d0b

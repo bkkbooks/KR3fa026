@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1873
+seq: 1873
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度室十度星骵五等羽林軍一十九土木亥宮經度三百四十二度二十六分緯度赤南二十四度二十七分星骵五等宿度室十度羽林軍二十土木亥宮
+  hash: sha256:5d8c6d04367e7bc42b852a6060e6f5b2b28e51496f1e60e063f53cab72624606
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:01e0a0fe1db337a7f6f7479943d2d150538f7d0477139bdccb683158ece0ad32

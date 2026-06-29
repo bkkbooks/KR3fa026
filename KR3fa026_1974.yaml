@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1974
+seq: 1974
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等翌宿十四巳宮經度一百五十七度一十五分緯度赤南一十八度一十分宿度本五度星骵六等翌十五巳宮經度一百六十八度三拾分
+  hash: sha256:855b7ba7d41a66102356de1ea6380d0e72df90fe3a571201f2e8bf386f0a6768
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:492ce667fd7513cfa647e25351a5548b0519fdce9f0562aad2e22c661ca87ae6

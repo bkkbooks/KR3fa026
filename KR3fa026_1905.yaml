@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1905
+seq: 1905
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵五等雷電五亥宮經度三百三十一度緯度赤北八度宿度危十三度星骵雷電六亥宮經度三百三十四度
+  hash: sha256:5df4b1de40c82f22423f756dc29b626b1c56ecb2bca10094297fb6898b2ea895
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:3aa7e99a058cecb3c1d1a9f503cf13fe5125da4e8f02b8579775253d1c7a36a4

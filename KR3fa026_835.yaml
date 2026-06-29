@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/835
+seq: 835
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 北河南五火未宮經度一百六度二十一分緯度赤北二十八度四十三分宿度井二十六度星骵六等積薪南二水金未宮經度一百八度二分緯度赤北一十六度三十五分
+  hash: sha256:db752e4a1bd115badea565bbbfdd402350546928007bcbceceb24e95bbaa5109
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:adbf2f2ae3ebd3c37f6142bcf63341bbfc299d6dd0341d87699812b70cc9a051

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1232
+seq: 1232
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 参旗之图参旗一土木申宮經度六十七度五十一分緯度赤北一十三度三十五分宿度畢一十五度
+  hash: sha256:590f2bd1ed1846f1298006067d4f42aa6b9f9806837ea0e8c5e2bc338aafc308
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:0988bb97df23e7ccb48f61c1e27d9ff5a00c2942b67fb58738b97cda4a151bb0

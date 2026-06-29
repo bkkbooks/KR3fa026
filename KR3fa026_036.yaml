@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 諸侯一已宮經度一百七十一度緯度赤北一十六度宿度翌一十八度星骵諸侯二已宮經度一百七十三度緯度赤北一十八度
+  hash: sha256:4bbed137162fe39deb7770822cc2a9491ccee673bd159a5aa2b2dd045ed3c145
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:b8b65d62710f7352024cf8df4b885cd227d282bb9aabe3f5d26a11a6abf5cfe5

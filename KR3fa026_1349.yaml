@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1349
+seq: 1349
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 房宿無名之星西咸池西七水火夘宮經度二百二十八度二分緯度赤南一十五度三十分宿度房四度星骵四等西咸池西八水夘宮經度二百二十六度二分
+  hash: sha256:f478b4fb5c8b9151cc1267d51dd30d34365bb5c9c0226371a773688a5490bfce
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:e6d203c313c45cf9569799a3f1c84eac93b1d5a278aee72f9b9214874bb5adac

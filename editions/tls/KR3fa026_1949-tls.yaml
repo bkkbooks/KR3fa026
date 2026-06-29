@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1949
+seq: 1949
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等張宿六午宮經度一百四十七度三十分緯度赤南一十五度五十分宿度本十二度星骵六等
+  hash: sha256:30c19809eb005c67f393d68e2ba3f8f3812358121fc6526897d695a683dc3a8c
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:f5a3abdb0f0bb13ee5dedad0f8e042492c107eb27d64b7ac1c8f4174cf95ba0d

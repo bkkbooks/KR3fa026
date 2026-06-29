@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/222
+seq: 222
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經度二百四十一度緯度赤道南宿度尾四度星骵貫索之圖
+  hash: sha256:d61d468708b23562e30a948d7c90e9ac2639e0e614d17a28c97553d6339cb875
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:bcac44c43d9e54000d0154bb8673d5411e4db64d3c8757078193281276f4fdea

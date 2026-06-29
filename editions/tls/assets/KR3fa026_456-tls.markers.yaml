@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/456
+seq: 456
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p116.s1.1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup106, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg-start', offset: 3, content: '', id: KR3fa026_tls_001-p116.s1.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p116.s1.2]}
+  - {type: 'tls:seg', offset: 3, content: '', id: KR3fa026_tls_001-p116.s1.2}
+  - {type: 'tls:seg-end', offset: 5, content: '', id: KR3fa026_tls_001-p116.s1.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 5, content: '', id: KR3fa026_tls_001-p116.s2}
+  - {type: line-break, offset: 5, content: '', id: KX_2_dup104, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 11, content: '', id: KR3fa026_tls_001-p116.s3}
+  - {type: line-break, offset: 11, content: '', id: KX_3_dup105, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR3fa026_tls_001-p116.s4}
+  - {type: line-break, offset: 19, content: '', id: KX_4_dup101, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR3fa026_tls_001-p116.s5}
+  - {type: line-break, offset: 24, content: '', id: KX_5_dup92, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3fa026_tls_001-p116.s6}
+  - {type: line-break, offset: 26, content: '', id: KX_6_dup96, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: 'tls:seg', offset: 30, content: '', id: KR3fa026_tls_001-p116.s8.1}
+  - {type: line-break, offset: 30, content: '', id: KX_8_dup101, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg-start', offset: 33, content: '', id: KR3fa026_tls_001-p116.s8.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p116.s8.2]}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR3fa026_tls_001-p116.s8.2}
+  back: []
+hash: sha256:9e2bf30e5d83e11344fd9cca39d5cdce2c2738f02325f520221b7df5456ec4e5

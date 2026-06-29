@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/641
+seq: 641
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p162.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup150, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 10, content: '', id: KR3fa026_tls_001-p162.s11}
+  - {type: line-break, offset: 10, content: '', id: KX_11_dup146, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 15, content: '', id: KR3fa026_tls_001-p162.s12}
+  - {type: line-break, offset: 15, content: '', id: KX_12_dup145, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR3fa026_tls_001-p162.s13.1}
+  - {type: line-break, offset: 19, content: '', id: KX_13_dup139, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg-start', offset: 23, content: '', id: KR3fa026_tls_001-p162.s13.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p162.s13.2]}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR3fa026_tls_001-p162.s13.2}
+  - {type: 'tls:seg-end', offset: 25, content: '', id: KR3fa026_tls_001-p162.s13.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 25, content: '', id: KR3fa026_tls_001-p162.s14}
+  - {type: line-break, offset: 25, content: '', id: KX_14_dup139, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 37, content: '', id: KR3fa026_tls_001-p162.s15}
+  - {type: line-break, offset: 37, content: '', id: KX_15_dup138, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 49, content: '', id: KR3fa026_tls_001-p162.s16}
+  - {type: line-break, offset: 49, content: '', id: KX_16_dup134, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 54, content: '', id: KR3fa026_tls_001-p162.s17}
+  - {type: line-break, offset: 54, content: '', id: KX_17_dup134, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:d47a58f3233f7289e4a55d64fa9ee12a442b2e1d28bb5823bb450ecd77e0a5df

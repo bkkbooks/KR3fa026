@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/643
+seq: 643
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 外廚南五午宮經度一百二十六度一十二分緯度赤南一十四度三十九分宿度柳十一度星骵六等外廚南六午宮經度一百二十七度二十一分緯度赤南一十二度六分
+  hash: sha256:6a569b623081b646cdc9d5c70a34d08a8d53db2b0859dd3e2d3e4570aa8292ed
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:a787a4f3c6abfb7c9f24c347cb3a8d6b5b5e79f343cfc13a8cd7179e9bd25697

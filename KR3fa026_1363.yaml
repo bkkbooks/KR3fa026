@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1363
+seq: 1363
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 積卒星一火土夘宮經度二百二十三度三十四分緯度赤南三十六度四十八分星骵五等
+  hash: sha256:f16e41aebe71a248b979f727bcd6d2e6bb4e29b70f7c36720c0f9fcc0c5e0df5
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:eb9dfc6faf74a5208a8c5851ceba3db7cd4af917e9fb4e7f9e5c192e2611fe85

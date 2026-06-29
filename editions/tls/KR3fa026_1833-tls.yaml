@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1833
+seq: 1833
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 壘壁陣一火子宮經度三百一十八度五十三分緯度赤南二十一度三分宿度危一度星骵四等壘壁陣二火子宮經度三百二十度三十分緯度赤南二十度三十二分
+  hash: sha256:8e857bf6b7b5aa8620adbacbfa02f106aef09c9b71e09a5a6d4f327b4e7238d2
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:3a3813f3528afbf6e2f614ee75af5659f4ee42616375f6691e47b502e226321d

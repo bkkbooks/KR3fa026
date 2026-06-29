@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1797
+seq: 1797
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 虚梁之图虚梁一子宮經度三百二十三度緯度赤南十度宿度危四度六十分星骵四等
+  hash: sha256:26e8250426bcb83175df03691ea58ec279bec6c6ba3f766fba7b1dfb4ec7abf2
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:27cef1503d5fe279e99e34a49ba0b70a7adca2fa2f06c9613fcdcbd3911d2571

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1699
+seq: 1699
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經度三百一十四度九分緯度赤北八度三十七分宿度虚六度星骵四等泣星之圖泣星一水土子宮
+  hash: sha256:3dd02b83b6d86359ae24571f070166a87e560ddaf1aa62bc6abd7094d4cb277d
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:36ce841e4504e5c09b6b161116ab145612ceef7d57ac4d4d3eead2de777b821c

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1909
+seq: 1909
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 一螣蛇金水亥宮經度三百三十九度緯度赤北五十五度宿度室五度星骵螣蛇二金水亥宮經度三百三十九度緯度赤北五十七度
+  hash: sha256:ce38d01da8079767e657dc3561ea908e33988daf09a6013d153c5f296fbb2e1a
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:1c79769c3f298b9d3605cf9b9b2c2f519cc0b68c9200a1eea04c353434732c47

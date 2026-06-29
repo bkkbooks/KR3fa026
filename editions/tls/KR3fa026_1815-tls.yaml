@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1815
+seq: 1815
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱元子纂輯室宿室宿之圖室宿一火水亥宮經度三百四十一度三十四分
+  hash: sha256:1c2d53d098f21cc32819bb0d7118e26b47d24ff08cb5cc810bf8d3703c511844
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:dd2f1fbeb9d9f8108211103fce7452186d5ef319beb9c081aa4928b50773e854

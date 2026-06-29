@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/605
+seq: 605
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 緯度赤北一十九度三十二分宿度柳九度星宿四等積尸氣之圖在鬼宿中積尸氣火日午宮經度一百二十四度二十八分緯度赤北二十度五十九分
+  hash: sha256:09d1ddd0753cd13c83fa3d5feb78239b123362b755f433cdd269ef2f799c6d16
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:13de23e769455f65c5bf8a2b20460d8d2cf59e43d620924d9b468c3de6aa4052

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1771
+seq: 1771
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度星骵六等天鈎之圖
+  hash: sha256:2ee0911fc7b66d734ebe27703e866b1e2eddd7f93771b98a2cda47b2e6a91d0c
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:41dc46c72462d576e69ac17065ed13d628a2f60cdc857c9aa5511368556ee01e

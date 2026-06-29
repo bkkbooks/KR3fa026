@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/654
+seq: 654
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 栬元子驀輯柳宿柳宿之圖
+  hash: sha256:2cd1e6a74f8ad9936d01329177f80ee9f05ebbb882a75d9e512b4ac647a0c984
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:3196d408e77fb79f6723dcc5420bd8f074dcd6b621caeadcb222a18d0380cd69

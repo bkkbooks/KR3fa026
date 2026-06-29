@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1353
+seq: 1353
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 東咸池東五金寅宮經度二百四十一度三十分緯度赤南二十一度三十七分宿度尾五度星骵五等曰北六夘宮經度二百三十三度一十分緯度赤南一十九度五分
+  hash: sha256:7e28de8d519f26bbe3ccf23108d8fce5f8c6d6de2d2d941eb18431c55cf5c93d
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:e4cf58b44684638925d1f925da5bcfbf3436dfad73065c16227701edbd69d096

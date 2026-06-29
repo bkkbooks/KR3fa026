@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/778
+seq: 778
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 水府三土木中宮經度八十七度四十分緯度赤北一十六度九分宿度井七度星骵六等水府四土木中宮經度八十八度二十八分緯度赤北一十六度一十二分
+  hash: sha256:0f1914df1a85734ccc1388124eb290986a51ce7bb09c5f473cb75e9b7ac0f2e2
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:0858cdb8b9ae542eb92dbcba6e07a05922c3829f7f851b240d07672caecc50d0

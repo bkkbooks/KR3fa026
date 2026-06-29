@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1361
+seq: 1361
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵一等心宿三火木經度二百四十三度一十八分緯度赤南二十七度一十分宿度尾七度星骵四等積卒之圖積卒上下共十二星并列
+  hash: sha256:c9e04a9ec6c6149a5d287bbf806c25824131f4f0aaa022b93bee7d904935794e
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:655de70b8ba53dd64effa95f4143b94d5c29d1f417a360d7b5bac54657e60a9a

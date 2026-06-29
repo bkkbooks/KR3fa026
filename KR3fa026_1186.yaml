@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1186
+seq: 1186
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 諸王一火水申宮經度八十二度四十四分緯度赤北二十七度二十八分宿度井二度星骵四等諸王二火水申宮經度七十九度一十一分緯度赤北二十五度三十七分
+  hash: sha256:f60cf01addaf505341ffa1fbf3a056726f4cdd254e0a1c2d82703a57856f3f78
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:d5312844dde0bdeb932ae7b945f2733149cc83258ef3b7f147cf2f2499aa5c15

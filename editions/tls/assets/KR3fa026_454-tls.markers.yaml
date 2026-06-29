@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/454
+seq: 454
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p115.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup106, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR3fa026_tls_001-p115.s11}
+  - {type: line-break, offset: 8, content: '', id: KX_11_dup103, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR3fa026_tls_001-p115.s12}
+  - {type: line-break, offset: 13, content: '', id: KX_12_dup103, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 15, content: '', id: KR3fa026_tls_001-p115.s13.1}
+  - {type: line-break, offset: 15, content: '', id: KX_13_dup98, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg-start', offset: 18, content: '', id: KR3fa026_tls_001-p115.s13.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p115.s13.2]}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR3fa026_tls_001-p115.s13.2}
+  - {type: 'tls:seg-end', offset: 20, content: '', id: KR3fa026_tls_001-p115.s13.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 20, content: '', id: KR3fa026_tls_001-p115.s14}
+  - {type: line-break, offset: 20, content: '', id: KX_14_dup98, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3fa026_tls_001-p115.s15}
+  - {type: line-break, offset: 26, content: '', id: KX_15_dup99, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR3fa026_tls_001-p115.s16}
+  - {type: line-break, offset: 34, content: '', id: KX_16_dup95, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 42, content: '', id: KR3fa026_tls_001-p115.s17}
+  - {type: line-break, offset: 42, content: '', id: KX_17_dup96, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:115781f8f6680806bad8e7a13205e635b4b1d0b9376482514e44d7f4a9c751d5

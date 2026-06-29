@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1357
+seq: 1357
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱元子纂輯心宿心宿之圖心宿一火木夘宮
+  hash: sha256:6b462560ee45a091dfcd70a59b6c93684d126b20b7af290db812b896ec9192ff
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:d2b70de687a8cf815a156f4b3216a507f9610cc20395bbb91c9842afd76e03e5

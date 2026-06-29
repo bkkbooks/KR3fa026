@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/831
+seq: 831
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 井宿無名之星井宿南九水未宮經度九十八度一十八分緯度赤北一十三度三十六分宿度井一十八度星骵六等井宿南十未宮經度九十五度三分
+  hash: sha256:cb6f0322eb3959817f8154766a90c47775ee3243e230f9e09d9cf9443e9c6e90
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:736cb779469e6b372df45478d6d253b2928177e8c9f06f47cae950a171f73ffb

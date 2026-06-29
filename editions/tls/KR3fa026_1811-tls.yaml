@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1811
+seq: 1811
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 危宿無名之星盖屋西經度緯度宿度星骵危宿西水土子宮經度三百二十六度四十六分
+  hash: sha256:de1ada9da015c0d7f1e2988194cc5ad7b7cec4a64ac14e94a3e417d8554bd301
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:9516113a4f357e5d530469b2e5287c1b75c33feb0a78810a6ef25c9a93640557

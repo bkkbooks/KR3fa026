@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/450
+seq: 450
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵亢池五辰宮經度二百三度緯度赤北一十四度宿度亢三度二十分星骵亢池六辰宮經度二百三度三十二分
+  hash: sha256:5c8d4c0be5cf8aa512e3d145c68e2e67f0cc3c8af543e2faed00ecdaff852c67
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:377f04fa178ce31bb4d297edb2264e0a7b90b88834b88eb689b5763ab9f935d9

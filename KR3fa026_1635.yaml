@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1635
+seq: 1635
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度女八度星骵三等瓠瓜三火土子宮經度三百七度二十九分緯度赤南一十四度三分宿度女十度星骵三等瓠瓜四火土子宮
+  hash: sha256:f338a6fe623423744b261a49164022c41576f717033829cc4dd6849e6ef30c70
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:b2010e8f5e34ec6d38b19bcc0a36f262df5e87a17cad929e9b76218662bdbae2

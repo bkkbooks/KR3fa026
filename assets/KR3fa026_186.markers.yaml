@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/186
+seq: 186
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p47.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup43, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR3fa026_tls_001-p47.s11}
+  - {type: line-break, offset: 12, content: '', id: KX_11_dup43, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fa026_tls_001-p47.s12}
+  - {type: line-break, offset: 22, content: '', id: KX_12_dup43, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 27, content: '', id: KR3fa026_tls_001-p47.s13}
+  - {type: line-break, offset: 27, content: '', id: KX_13_dup42, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 31, content: '', id: KR3fa026_tls_001-p47.s14.1}
+  - {type: line-break, offset: 31, content: '', id: KX_14_dup42, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg-start', offset: 34, content: '', id: KR3fa026_tls_001-p47.s14.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p47.s14.2]}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR3fa026_tls_001-p47.s14.2}
+  - {type: 'tls:seg-end', offset: 38, content: '', id: KR3fa026_tls_001-p47.s14.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 38, content: '', id: KR3fa026_tls_001-p47.s15}
+  - {type: line-break, offset: 38, content: '', id: KX_15_dup40, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 50, content: '', id: KR3fa026_tls_001-p47.s16}
+  - {type: line-break, offset: 50, content: '', id: KX_16_dup40, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 60, content: '', id: KR3fa026_tls_001-p47.s17}
+  - {type: line-break, offset: 60, content: '', id: KX_17_dup41, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:7d2ea503cfae95cfd19c44b826840561f1d5e2d39f4edfed084016ff72ae5976

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1925
+seq: 1925
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵螣蛇十四子宮經度三百二十七度緯度赤北四十六度宿度危九度星骵螣蛇十五子宮經度三百二十八度
+  hash: sha256:f77b326e1ef1c3196c8d8863c97758f60fd2d8af7ef03046b9a246451238180b
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:f08457290c23199eeb1400dcac4bebb732a4a8ee8502132f3d32a63c209b4a76

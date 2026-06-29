@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/780
+seq: 780
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度井八度星骵六等水位之圖水位一未宮經度一百七度一十分緯度赤北一十二度四十五分
+  hash: sha256:4632547ae4b13773a11e4b4f27a1641dd88399735e6e1833fee2c5b1fa033b8e
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:554585187ee707cca79dc81effd95f04f3fcef9ae68b43fcdafc46d8cc07dd8d

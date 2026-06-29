@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1721
+seq: 1721
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經度三百一十六度緯度赤南三十度宿度虚六度半星骵天壘九子宮經度三百一十五度緯度赤南二十九度宿度虚五度太
+  hash: sha256:09ed0dbbcdf035151caf5db197135a9e688fe4d5aeb0209b5cf6fe43491f76fd
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:9066684044fd7ae98182b3917deb082e116713ab59071a8c9de8dad8eb3b2c02

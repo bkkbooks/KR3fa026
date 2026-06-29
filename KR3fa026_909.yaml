@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/909
+seq: 909
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 土公一金木亥宮經度三百五十五度五十七分緯度赤北六度二十一分宿度壁六度星骵六等土公二金木戍宮
+  hash: sha256:b79f9c5b737d88f245b036b0e6682f413d6abf4c0d98e4722529f268ae3225ad
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:f8740541d680281e3399662d1c9c6067b0a4d5ecc56c31a0f6b7cd2da3c4f454

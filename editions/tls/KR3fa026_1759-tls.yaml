@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1759
+seq: 1759
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 臼星三子宮經度三百二十二度緯度赤北二十二度宿度危四度星骵四等臼星四子宮經度三百二十四度緯度赤北二十四度
+  hash: sha256:dd71691bb8607a423adad260025831c70e4188872b7cfb651890731897c2e090
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:04df23693e2145573b945efd4c844f85d7b591bc0bd8581cac5782d1883ee760

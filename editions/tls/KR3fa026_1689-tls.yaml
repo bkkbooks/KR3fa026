@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1689
+seq: 1689
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 司命二子宮經度三百一十三度緯度赤南二度宿度虚四度星骵司禄之圖
+  hash: sha256:e17164d68a7266a6f9846ccfa244f0cb868ae2e4dcfdc91046d7d0cd60888d85
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:db4e9654db64f659cfae445517238458b7e599fb4d9391e3517bde0cdec58bc5

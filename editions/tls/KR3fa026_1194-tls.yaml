@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1194
+seq: 1194
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天關火水申宮經度七十八度五十一分緯度赤北二十度五十三分宿度参九度星骵三等天高之圖
+  hash: sha256:fee5aec1bda6d998bcacf4c4785f51d205361c8f6da2c158f45a92e7375370e4
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:82dbe7c8079732026a25814fb895f52954d54cf938b90acb8cc587d851ffd106

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/913
+seq: 913
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鈇鑕一戍宮經度一度緯度宿度奎三度星骵
+  hash: sha256:9ad1de681ba0e38ab6880c589368c8af2eeea6f186c4a3f581f81737c7bc8630
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:018248d6231d03ca558076472df4c1955e525cc353622f3af4d4403df80d906e

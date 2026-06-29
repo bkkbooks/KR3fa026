@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/1701
+seq: 1701
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p431.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup392, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR3fa026_tls_001-p431.s11}
+  - {type: line-break, offset: 12, content: '', id: KX_11_dup383, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fa026_tls_001-p431.s12}
+  - {type: line-break, offset: 22, content: '', id: KX_12_dup377, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 29, content: '', id: KR3fa026_tls_001-p431.s13}
+  - {type: line-break, offset: 29, content: '', id: KX_13_dup369, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR3fa026_tls_001-p431.s14.1}
+  - {type: line-break, offset: 33, content: '', id: KX_14_dup361, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg-start', offset: 36, content: '', id: KR3fa026_tls_001-p431.s14.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p431.s14.2]}
+  - {type: 'tls:seg', offset: 36, content: '', id: KR3fa026_tls_001-p431.s14.2}
+  - {type: 'tls:seg-end', offset: 40, content: '', id: KR3fa026_tls_001-p431.s14.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 40, content: '', id: KR3fa026_tls_001-p431.s15}
+  - {type: line-break, offset: 40, content: '', id: KX_15_dup364, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 52, content: '', id: KR3fa026_tls_001-p431.s16}
+  - {type: line-break, offset: 52, content: '', id: KX_16_dup354, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 63, content: '', id: KR3fa026_tls_001-p431.s17}
+  - {type: line-break, offset: 63, content: '', id: KX_17_dup353, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:d947643a0035e0e8716327a34469b56eaba4cc420a4926e97eb2acd2c0b6f773

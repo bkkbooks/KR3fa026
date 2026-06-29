@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/176
+seq: 176
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 市樓六寅宮經度二百五十度緯度赤南十一度宿度尾一十三度星骵車肆之圖
+  hash: sha256:01c21baa821e2edfa180308166f05a484c2055d58ea147e2ba069595fd016251
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:d7de3b9fa86461d307cd726e262969902d063613132b4bab98338dc85a6042eb

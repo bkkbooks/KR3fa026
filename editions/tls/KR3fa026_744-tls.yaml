@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/744
+seq: 744
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵三等井宿六水未宮經度九十七度一十五分緯度赤北二十二度九分宿度井一十七度星骵六等井宿七土未宮經度一百度八分
+  hash: sha256:c9c37c96e5d9a43d726bb383a12f3ec880d8968f7e976fc836f3fbc7d90583c5
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:fc8bdd39cc79215b2ac53385c9f5416a0658f5f5966b524e6758a60ea4bdf04a

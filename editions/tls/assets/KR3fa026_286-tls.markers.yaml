@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/286
+seq: 286
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p72.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup67, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 10, content: '', id: KR3fa026_tls_001-p72.s11}
+  - {type: line-break, offset: 10, content: '', id: KX_11_dup65, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 15, content: '', id: KR3fa026_tls_001-p72.s12}
+  - {type: line-break, offset: 15, content: '', id: KX_12_dup66, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR3fa026_tls_001-p72.s13.1}
+  - {type: line-break, offset: 19, content: '', id: KX_13_dup64, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg-start', offset: 23, content: '', id: KR3fa026_tls_001-p72.s13.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p72.s13.2]}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR3fa026_tls_001-p72.s13.2}
+  - {type: 'tls:seg-end', offset: 26, content: '', id: KR3fa026_tls_001-p72.s13.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3fa026_tls_001-p72.s14}
+  - {type: line-break, offset: 26, content: '', id: KX_14_dup64, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 36, content: '', id: KR3fa026_tls_001-p72.s15}
+  - {type: line-break, offset: 36, content: '', id: KX_15_dup61, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 48, content: '', id: KR3fa026_tls_001-p72.s16}
+  - {type: line-break, offset: 48, content: '', id: KX_16_dup60, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 55, content: '', id: KR3fa026_tls_001-p72.s17}
+  - {type: line-break, offset: 55, content: '', id: KX_17_dup61, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:0d6ec0c171d52918d62a488117c901f7e1be0510b4c0c210597db5cff3093ad5

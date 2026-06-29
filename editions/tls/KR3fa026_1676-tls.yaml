@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1676
+seq: 1676
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 女宿無名之星天津內十金水子宮經度三百八度二十三分緯度赤北三十五度一十五分宿度女一十度星骵四等天津西十一金水丑宮經度二百九十五度五十五分
+  hash: sha256:5499dc5128120f343713d509c46268f282150534dffef1abf783c1c366a92ba7
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:5d764aa79d19984bc80c99c1d78b178ed0fe54535509ce3c9576ad1db96c360d

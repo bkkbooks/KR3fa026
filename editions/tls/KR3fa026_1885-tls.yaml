@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1885
+seq: 1885
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經度三百三十度二十四分緯度赤南二十八度二十分宿度危一十三度星骵五等羽林軍二十九土亥宮經度三百二十七度三十二分緯度赤南二十八度三十四分宿度危一十度
+  hash: sha256:bce09e53c6314551ed9fa49fb2de1d51f39a7b26a33f2398898f74c5d24e87c1
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:47273e52ec4ee97cbc743c5b912c0d6feb37cbf68528a5a1f4db91d15881adfa

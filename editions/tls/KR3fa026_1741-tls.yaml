@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1741
+seq: 1741
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 緯度赤南二度五分宿度危九度星骵三等危宿二水土子宮經度三百二十七度五十二分緯度赤南四度二十六分宿度危十度星骵四等
+  hash: sha256:2b66ec8a4869bc71670132754bd469f28603fbf55928dd2d0439775f726241ff
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:6293a1ad2ee84cb3793c9120971b003226e8b6bd05ace8372676f50673f59c5d

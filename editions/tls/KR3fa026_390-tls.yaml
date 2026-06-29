@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/390
+seq: 390
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 折威之圖折威星辰宮經度二百二度緯度赤南一十三度
+  hash: sha256:1ad358bf50db8e54039b924023229f0f5952efbd1f90beaea9609d285b715e03
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:7259596d48b28baa8e594f609627dc8c1775ef5f7eb593e202d5ef877a5d3860

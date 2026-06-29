@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/351
+seq: 351
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵四等南門之圖南門一金木經度一百九十七度二十七分緯度赤南五十二度二十分宿度角十度
+  hash: sha256:389fd39ad9fdaea5e03abeef7d218410c2dca1d2d451369ce0208c11a0fc78a9
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:155edb5bbcd328bfb73a6ffb6f749aafb90a080f227745678cb4a26f9202f003

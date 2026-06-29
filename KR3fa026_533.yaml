@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/533
+seq: 533
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星骵五等
+  hash: sha256:6cc060a14db2c56e03fc79294b0be3d84dc207b0c2796ccf47391999941db165
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:3a79247bd93670c88cd1fe90cef59288fc020d672fd8ecd8c948e36933d5625a

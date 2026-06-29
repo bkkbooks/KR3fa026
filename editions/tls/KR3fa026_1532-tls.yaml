@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1532
+seq: 1532
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宿度女七度星骵五等羅堰三經度緯度宿度星骵九坎之圖
+  hash: sha256:894fa10f5fcc1c96bc031af79ff6e35f949ebf6f7d38a369d9ebe6fd559bb5e0
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:c02a14184c35a351b586df13d7f9dff0e7b131731669880707e096cf0990e2cd

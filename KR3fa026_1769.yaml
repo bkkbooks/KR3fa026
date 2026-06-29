@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1769
+seq: 1769
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 車府六金水子宮經度緯度赤北宿度星骵六等車府七金水子宮經度緯度赤北
+  hash: sha256:5cdc29a1047c535e3806266817d609b0b92a0137786323d63e7337fccaf96d6d
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:0740e235723bd4e823d67717b04b2fe380544c4c6f6922a33c5f271185eb57be

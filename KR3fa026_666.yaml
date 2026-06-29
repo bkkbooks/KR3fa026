@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/666
+seq: 666
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 酒旗之圖酒旗一金水午宫經度一百四十度三十二分緯度赤北一十五度一十一分宿度張五度
+  hash: sha256:ddc929a84f8d4aac6880ce80262def5cafaa4f1e58a1359a326d913aed38341d
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:8cc9ee30e063aeb77cf430a2eaf5ec29a9b74cbbf0b391880176013f44d72427

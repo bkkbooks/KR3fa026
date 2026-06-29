@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/markers/1801
+seq: 1801
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p456.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup417, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR3fa026_tls_001-p456.s11}
+  - {type: line-break, offset: 6, content: '', id: KX_11_dup407, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR3fa026_tls_001-p456.s12.1}
+  - {type: line-break, offset: 8, content: '', id: KX_12_dup401, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg-start', offset: 11, content: '', id: KR3fa026_tls_001-p456.s12.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p456.s12.2]}
+  - {type: 'tls:seg', offset: 11, content: '', id: KR3fa026_tls_001-p456.s12.2}
+  - {type: 'tls:seg-end', offset: 13, content: '', id: KR3fa026_tls_001-p456.s12.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR3fa026_tls_001-p456.s13}
+  - {type: line-break, offset: 13, content: '', id: KX_13_dup391, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fa026_tls_001-p456.s14}
+  - {type: line-break, offset: 22, content: '', id: KX_14_dup383, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 31, content: '', id: KR3fa026_tls_001-p456.s15}
+  - {type: line-break, offset: 31, content: '', id: KX_15_dup386, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 39, content: '', id: KR3fa026_tls_001-p456.s16}
+  - {type: line-break, offset: 39, content: '', id: KX_16_dup376, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 41, content: '', id: KR3fa026_tls_001-p456.s17}
+  - {type: line-break, offset: 41, content: '', id: KX_17_dup375, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:0ea92d3267d9d1038460e683b50bdf89521470cd278561d592f22b1771ac6126

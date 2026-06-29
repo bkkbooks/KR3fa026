@@ -1,0 +1,27 @@
+canonical_identifier: bkk:krp/KR3fa026/bkk/v1/markers/1154
+seq: 1154
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p292.s10}
+  - {type: line-break, offset: 0, content: '', id: KX_10_dup267, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3fa026_tls_001-p292.s11}
+  - {type: line-break, offset: 2, content: '', id: KX_11_dup259, _xml_error: duplicate-id, _xml_original_id: KX_11}
+  - {type: 'tls:seg', offset: 4, content: '', id: KR3fa026_tls_001-p292.s12}
+  - {type: line-break, offset: 4, content: '', id: KX_12_dup256, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR3fa026_tls_001-p292.s13}
+  - {type: line-break, offset: 6, content: '', id: KX_13_dup250, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR3fa026_tls_001-p292.s14.1}
+  - {type: line-break, offset: 8, content: '', id: KX_14_dup244, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: punctuation, offset: 9, content: □, id: KR3fa026_tls_1154-bkkpn1}
+  - {type: 'tls:seg-start', offset: 9, content: '', id: KR3fa026_tls_001-p292.s14.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p292.s14.2]}
+  - {type: 'tls:seg', offset: 9, content: '', id: KR3fa026_tls_001-p292.s14.2}
+  - {type: 'tls:seg-end', offset: 13, content: '', id: KR3fa026_tls_001-p292.s14.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR3fa026_tls_001-p292.s15}
+  - {type: line-break, offset: 13, content: '', id: KX_15_dup246, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR3fa026_tls_001-p292.s16}
+  - {type: line-break, offset: 23, content: '', id: KX_16_dup243, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 35, content: '', id: KR3fa026_tls_001-p292.s17}
+  - {type: line-break, offset: 35, content: '', id: KX_17_dup244, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  back: []
+hash: sha256:bcb1ce57513fca86a34c3d06ca16515650ee2801dc84d65875e2179aa561d6a2

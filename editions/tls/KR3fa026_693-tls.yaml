@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/693
+seq: 693
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 軒轅一火土午宮經度一百二十九度二十一分緯度赤北四十三度二十分宿度柳十四度星骵四等軒轅二火土午宮經度一百三十度三十六分緯度赤北三十九度五十四分
+  hash: sha256:31969b764b68ef0d7fa6bb02431bd43140e3725ef1963669c89fcf1f10932d24
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:1a880261ceac30285dea248bb03300a66ad0e5a94aa8bd4e99350a35ade9f6c6

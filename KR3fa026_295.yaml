@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/295
+seq: 295
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 抱亢子篡輯角宿角宿之圖角宿一金火辰宮經度一百九十六度二十六分
+  hash: sha256:8d973b0c8018803c7eeae3cfdd01f559fa8c3e714f57d427b3a8b59a0662f362
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:889d20b51a7152e818b1846fe91da2ce71ecef95cd4bee84626df92770f347b5

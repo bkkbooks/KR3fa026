@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa026/tls/v1/juan/1729
+seq: 1729
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 敗臼一子宮經度三百一十七度緯度赤南四十九度宿度虚八度星骵敗臼二子宮經度三百一十八度緯度
+  hash: sha256:8dec58a68ab83a51881e20a511970eb6d5d2eca3c56ed0e89a3def40e7df3b4f
+metadata:
+  title: 周天星位經緯宿度考
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa026.xml
+hash: sha256:896040347a0bc812448ce167db212afe4b8da9d733998b141a1928c147ece097
