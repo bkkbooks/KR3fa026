@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 宿度井三十度星骵四等弧矢南十六土未宮經度一百一十二度三十九分緯度赤南二十九度二十四分宿度井三十二度星骵四等弧矢北十七土未宮
-  hash: sha256:d3747fbba624e412d6ec1624257350ebed5e7848f58e36b70bc8fb38d0d7b676
+  text: 宿度井三十度星骵四等弧矢南十六土未宮經度一百一十二度三十九分緯度赤南弍十九度二十四分宿度井三十二度星骵四等弧矢北十七土未宮
+  hash: sha256:f9d6590421af705692e67c4d8ee604e940a8ce9e565800fec8a6b815d7dd2e74
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:932ab3ca8f6f9212aa4350544ca78fb806187273348d3e50293ab79c2d4cc13d
+hash: sha256:12eca67456a5524a97071227a4e90692a8fa37083c9883ca0afb4ad3c9ffc82a

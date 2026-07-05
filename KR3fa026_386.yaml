@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 緯度赤北一十九度三十七分宿度氐十一度星體四等陽門之圖陽門一金水卯宮經度二百一十四度二十二分
-  hash: sha256:3cd2cd8536e4817d299cd5d232485f705eb595987f7da54cd6cba14cb526d9ff
+  text: 緯度赤北一十九度三十七分宿度氐十一度星体四等陽門之圖陽門一金水卯宮經度二百一十四度二十二分
+  hash: sha256:89554833dd6cf969e467b31b639b8ef2e6517eae4814fc14b5f1c64ef29dd5a9
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:6cfc6dc824067939b99d7770162a304fb9226211f06124015e1dd7284a4c67f4
+hash: sha256:67d745cab1674e08176f6bf2c4e48c62812e6ee00e0f9a582f12a9039959bc16

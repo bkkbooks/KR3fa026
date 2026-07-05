@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 庫樓之圖庫樓一金水辰宮
-  hash: sha256:dffe3fed0a231908bcf0b640d61142969a6c6a5da055dbdb96d54d1efc1c01d3
+  text: 庫楼之圖庫楼一金水辰宮
+  hash: sha256:5a88f2779fb5bc4e330b790c1317e3de69b548d2b0c6639486d802b0f335e819
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:1ff71111cc8f7a370b32cb337597e0678ece75c2d8055b1dcb3d2749fcb2c3e3
+hash: sha256:cf8cd0d18289d9ea558f6bb200b09bbf1efe5c6fa664e5d3153d7962c66ba891

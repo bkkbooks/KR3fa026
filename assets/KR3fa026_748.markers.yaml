@@ -5,10 +5,8 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p190.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup173, _xml_error: duplicate-id, _xml_original_id: KX_1}
-  - {type: substitution, offset: 0, original: 钺, replacement: 鉞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1941}}
   - {type: 'tls:seg', offset: 4, content: '', id: KR3fa026_tls_001-p190.s3.1}
   - {type: line-break, offset: 4, content: '', id: KX_3_dup174, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 4, original: 钺, replacement: 鉞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1941}}
   - {type: 'tls:seg-start', offset: 6, content: '', id: KR3fa026_tls_001-p190.s3.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p190.s3.2]}
   - {type: 'tls:seg', offset: 6, content: '', id: KR3fa026_tls_001-p190.s3.2}
   - {type: 'tls:seg-end', offset: 10, content: '', id: KR3fa026_tls_001-p190.s3.2_end, seg_type: comm}
@@ -25,4 +23,4 @@ markers:
   - {type: 'tls:seg-start', offset: 45, content: '', id: KR3fa026_tls_001-p190.s8.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p190.s8.2]}
   - {type: 'tls:seg', offset: 45, content: '', id: KR3fa026_tls_001-p190.s8.2}
   back: []
-hash: sha256:9c31c117341401ec9ebc5dc2ccdf9696f0d921b195f09819ef1855387728acd8
+hash: sha256:8c5e1733722ad786303836e9de2df293cf2559c05eb2bcaa7cc04b6b75955243

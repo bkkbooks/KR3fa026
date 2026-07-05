@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 宿度奎一十四度星骵六等奎宿十一火戍宮經度一十二度五十四分緯度赤北二十八度七分宿度奎十四度星骵五等奎宿十二火戍宮
-  hash: sha256:b69efd1835f14f765d469a509309c46c1c5e56d349eac757c1137295fac70a28
+  text: 宿度奎一十四度星骵六等奎宿十壹火戍宮經度一十二度五十四分緯度赤北二十八度七分宿度奎十四度星骵五等奎宿十二火戍宮
+  hash: sha256:e41b4384eea9688a645f5d287dc7f79b4526cf316bf0ce63a804c1129cea4566
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:82f4aef93cfc864a3a007b76be9cef322b99afbbc9187f6739181ac07f08cbf7
+hash: sha256:186fadab6208153a02d7950d7b1026cefd069fc0e256ddd20f0fb7722a44fde9

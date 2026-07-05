@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 太尊經度緯度宿度星骵少微之圖
-  hash: sha256:6b99df6945276941d4dc32d6ef9883a17cf9ca5186abe72d1648c9ee82ca9ee9
+  text: 太尊經度緯度宿度星骵少㣲之圖
+  hash: sha256:679f9105ee88804c91787cdae1489aff42cd4f7edee60104af18549ef5c3a4b9
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:530e7527ea38fc852475a9e15b1faa57e0c3f494952e51cee222b6cc1b93ca53
+hash: sha256:aa6c1c9bd73a14b2a58e6178082ae8f94f7953854161a2d7a5febac246075fd0

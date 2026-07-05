@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 宿度角一度星體四等明堂南四金水土已宮經度一百六十四度二十四分緯度一度三十六分宿度翌十一度星體四等少微西五已宮
-  hash: sha256:f488ca96e45c9d4498bfb1308ee0e97fb51b15ba5bced93532bd58bdd020aa3f
+  text: 宿度角一度星体四等明堂南四金水土已宮經度一百六十四度二十四分緯度一度三十六分宿度翌十一度星体四等少㣲西五已宮
+  hash: sha256:c3cde4dc2b7a5e6d122dc2cdaf5ccc630806f1e29d7ecab87eb2fa34e7a21bfb
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:d53949c9f08cb9c505efbaf03a73bfd8260c024d87a486babe740b689521573d
+hash: sha256:ed65d694fca17356e997fc8727336f78594fe42ff1146b7105350af94d12d0ad

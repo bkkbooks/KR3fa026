@@ -5,7 +5,6 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p82.s1.1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup75, _xml_error: duplicate-id, _xml_original_id: KX_1}
-  - {type: substitution, offset: 1, original: 楼, replacement: 樓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1329}}
   - {type: 'tls:seg-start', offset: 3, content: '', id: KR3fa026_tls_001-p82.s1.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p82.s1.2]}
   - {type: 'tls:seg', offset: 3, content: '', id: KR3fa026_tls_001-p82.s1.2}
   - {type: 'tls:seg-end', offset: 7, content: '', id: KR3fa026_tls_001-p82.s1.2_end, seg_type: comm}
@@ -19,7 +18,6 @@ markers:
   - {type: line-break, offset: 38, content: '', id: KX_5_dup67, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 42, content: '', id: KR3fa026_tls_001-p82.s6.1}
   - {type: line-break, offset: 42, content: '', id: KX_6_dup70, _xml_error: duplicate-id, _xml_original_id: KX_6}
-  - {type: substitution, offset: 43, original: 楼, replacement: 樓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1329}}
   - {type: 'tls:seg-start', offset: 45, content: '', id: KR3fa026_tls_001-p82.s6.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p82.s6.2]}
   - {type: 'tls:seg', offset: 45, content: '', id: KR3fa026_tls_001-p82.s6.2}
   - {type: 'tls:seg-end', offset: 49, content: '', id: KR3fa026_tls_001-p82.s6.2_end, seg_type: comm}
@@ -28,4 +26,4 @@ markers:
   - {type: 'tls:seg', offset: 61, content: '', id: KR3fa026_tls_001-p82.s8}
   - {type: line-break, offset: 61, content: '', id: KX_8_dup72, _xml_error: duplicate-id, _xml_original_id: KX_8}
   back: []
-hash: sha256:f18e2f1f374a732e6ccb024d5b5a366f8b2b4a0ecfa6d7501e4adcf343708155
+hash: sha256:576c2c343a86e505858c37afa5cc299c10b5f630aba60226414a6e3106eeceef
