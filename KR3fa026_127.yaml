@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 中台南十火已宮經度一百五十度五十四分緯度赤北三十二度四分宿度張一十六度星体三等中台南十一火已宮經度一百五十八度三分緯度赤北三十六度一十六分
-  hash: sha256:201eedb489c830c4339c88bb341d57d27ed174268119265056f2f53ab5fd4c0c
+  text: 中台南十火已宮經度一百五十度五十四分緯度赤北三十二度四分宿度張一十六度星體三等中台南十一火已宮經度一百五十八度三分緯度赤北三十六度一十六分
+  hash: sha256:8d7b725ad739a5be0ad1ecca045eba65d4b1b589902b304610c02bc6dc9d86af
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:f70dad00c46f35fe9a12574e2531394a33f41e4e2d6f7ac4f183b8eee4edda31
+hash: sha256:65d6680d733443f96142eaf9bb26a788e464636e54a6039ca4ee25fbf0e8b7dd

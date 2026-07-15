@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 星骵三等天倉五金土戍宮經度二十一度四十五分緯度赤南一十七度五十五分宿度娄七度星骵四等天倉六金土戍宮經度二十五度三十七分
-  hash: sha256:28f9dfc766dfcc4f24b1a93cbe599be3d63db3ca145febb6aebdf2d8b7a7dfc9
+  text: 星骵三等天倉五金土戍宮經度二十一度四十五分緯度赤南一十七度五十五分宿度婁七度星骵四等天倉六金土戍宮經度二十五度三十七分
+  hash: sha256:189028b2fd1d0fae958b5484836c1e01cddbc9791d47a45c66d21630fe56e1b3
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:d0fe5b758458031cbafa9c501eb2d7096e68a6435c44a209f7a702d40bc2cbf8
+hash: sha256:bf141acf782d755c4e045cc5e7308f42903d94ddc6f70bfcb9af3fe7c40868b1

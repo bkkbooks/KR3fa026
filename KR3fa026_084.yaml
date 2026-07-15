@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 經度一百六十七度五十五分緯度赤北度五十九分宿度翌五度星骵五等靈壹之圖靈壹一火土已宮
-  hash: sha256:74459783b28b5b50210eb30e0ef83555fd19dbc7e1ef7d6af9bbe09b6110a56c
+  text: 經度一百六十七度五十五分緯度赤北度五十九分宿度翌五度星骵五等靈一之圖靈一一火土已宮
+  hash: sha256:502545bd888f7a5d431d578933a093102003436fedc51230a15fecb894960ce1
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:62a50d08c90be69060c02016d208752fdf3722ff4161cf80f843976422e6a3b8
+hash: sha256:02c599bd464aeb736164b5cbe31973e62242c109227e94d125edba53a7672258

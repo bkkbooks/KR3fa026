@@ -5,6 +5,7 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p134.s1.1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup122, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: substitution, offset: 0, original: 娄, replacement: 婁, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17000}}
   - {type: 'tls:seg-start', offset: 4, content: '', id: KR3fa026_tls_001-p134.s1.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p134.s1.2]}
   - {type: 'tls:seg', offset: 4, content: '', id: KR3fa026_tls_001-p134.s1.2}
   - {type: 'tls:seg-end', offset: 6, content: '', id: KR3fa026_tls_001-p134.s1.2_end, seg_type: comm}
@@ -14,6 +15,7 @@ markers:
   - {type: line-break, offset: 15, content: '', id: KX_3_dup122, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 27, content: '', id: KR3fa026_tls_001-p134.s4}
   - {type: line-break, offset: 27, content: '', id: KX_4_dup117, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: substitution, offset: 29, original: 娄, replacement: 婁, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17000}}
   - {type: 'tls:seg', offset: 32, content: '', id: KR3fa026_tls_001-p134.s5}
   - {type: line-break, offset: 32, content: '', id: KX_5_dup106, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 36, content: '', id: KR3fa026_tls_001-p134.s6.1}
@@ -26,4 +28,4 @@ markers:
   - {type: 'tls:seg', offset: 53, content: '', id: KR3fa026_tls_001-p134.s8}
   - {type: line-break, offset: 53, content: '', id: KX_8_dup117, _xml_error: duplicate-id, _xml_original_id: KX_8}
   back: []
-hash: sha256:da6fca17fc23127411a1358baf094d6281da58a64f88cb77f307af58c82a34b9
+hash: sha256:061a36462ca390f7679c77defd7a836c0088b3943d1f0564f9211f8718d94afa

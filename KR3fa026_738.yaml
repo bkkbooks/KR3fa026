@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 井宿壹金水未宮經度九十度七分緯度赤北二十二度三十八分宿度井十度星骵三等井宿二金水未宮經度九十二度一十八分緯度赤南二十度二十三分
-  hash: sha256:09265933e796a8d28dacb74059760775bba042693a79454ddbde7cb27eb930a9
+  text: 井宿一金水未宮經度九十度七分緯度赤北二十二度三十八分宿度井十度星骵三等井宿二金水未宮經度九十二度一十八分緯度赤南二十度二十三分
+  hash: sha256:8e84a5e1d503954d37a337d76cd9c33d34457961eef293ae6ec453cd6b5e1da0
 metadata:
   title: 周天星位經緯宿度考
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa026.xml
-hash: sha256:be6229fd4d4209d97b7a971b292c1ff5909a82d029dd4d40ee75964686feb008
+hash: sha256:3fdbc8364b2e72ac3f6f4cc1bbc6fc79578e12e1dc1a5033f5109a39f6a13edc

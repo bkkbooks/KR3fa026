@@ -5,6 +5,7 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fa026_tls_001-p141.s10.1}
   - {type: line-break, offset: 0, content: '', id: KX_10_dup130, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: substitution, offset: 1, original: 闺, replacement: 閨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16991}}
   - {type: 'tls:seg-start', offset: 3, content: '', id: KR3fa026_tls_001-p141.s10.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p141.s10.2]}
   - {type: 'tls:seg', offset: 3, content: '', id: KR3fa026_tls_001-p141.s10.2}
   - {type: 'tls:seg-end', offset: 7, content: '', id: KR3fa026_tls_001-p141.s10.2_end, seg_type: comm}
@@ -18,6 +19,7 @@ markers:
   - {type: line-break, offset: 31, content: '', id: KX_14_dup121, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 35, content: '', id: KR3fa026_tls_001-p141.s15.1}
   - {type: line-break, offset: 35, content: '', id: KX_15_dup120, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: substitution, offset: 36, original: 闺, replacement: 閨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16991}}
   - {type: 'tls:seg-start', offset: 38, content: '', id: KR3fa026_tls_001-p141.s15.2, seg_type: comm, member_ids: [KR3fa026_tls_001-p141.s15.2]}
   - {type: 'tls:seg', offset: 38, content: '', id: KR3fa026_tls_001-p141.s15.2}
   - {type: 'tls:seg-end', offset: 42, content: '', id: KR3fa026_tls_001-p141.s15.2_end, seg_type: comm}
@@ -26,4 +28,4 @@ markers:
   - {type: 'tls:seg', offset: 52, content: '', id: KR3fa026_tls_001-p141.s17}
   - {type: line-break, offset: 52, content: '', id: KX_17_dup117, _xml_error: duplicate-id, _xml_original_id: KX_17}
   back: []
-hash: sha256:fda7364b7eb7b2e9b7339623cab3ebce27c9acc5ce2e0319efea7b653bd73c5c
+hash: sha256:0ea61b6356e632a88b17ba9fc3edb21c439aa4a04af3edf1c9dfdd585ffa892f
